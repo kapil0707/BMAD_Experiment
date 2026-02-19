@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMAD_Gemini_CLI - UX Design Directions</title>
+    <style>
+        body {
+            background-color: #121212;
+            color: #e0e0e0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        h1 {
+            color: #4CAF50;
+            border-bottom: 2px solid #333;
+            padding-bottom: 10px;
+        }
+        .direction-card {
+            background-color: #1e1e1e;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 30px;
+            border: 1px solid #333;
+        }
+        .direction-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        .direction-title {
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #81C784;
+        }
+        .terminal-window {
+            background-color: #000;
+            color: #fff;
+            font-family: 'Consolas', 'Courier New', monospace;
+            padding: 15px;
+            border-radius: 4px;
+            border: 1px solid #444;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+            line-height: 1.4;
+        }
+        .terminal-prompt {
+            color: #4CAF50;
+            margin-right: 8px;
+        }
+        .terminal-input {
+            color: #fff;
+        }
+        .terminal-output {
+            color: #bbb;
+            margin-top: 5px;
+            margin-bottom: 15px;
+        }
+        .highlight {
+            color: #81C784;
+            font-weight: bold;
+        }
+        .divider {
+            color: #555;
+            margin: 10px 0;
+        }
+        .tag {
+            color: #64B5F6;
+        }
+        .narrative {
+            font-style: italic;
+            color: #FFD54F;
+        }
+        .selected-badge {
+            background-color: #4CAF50;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8em;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>UX Design Directions: BMAD_Gemini_CLI</h1>
+        <p>Exploring visual representations of the "Silent Power Tool" vs "Narrative Journal" approaches.</p>
+
+        <!-- Direction 1: The Selected Choice -->
+        <div class="direction-card" style="border: 2px solid #4CAF50;">
+            <div class="direction-header">
+                <div class="direction-title">Direction: Speed with Narration (The "Surgical Story")</div>
+                <div class="selected-badge">Selected Direction</div>
+            </div>
+            <p><strong>Philosophy:</strong> Sub-second, single-line data entry combined with high-impact, narrative-based reporting. Efficiency for the ritual, meaning for the reflection.</p>
+            
+            <div class="terminal-window">
+                <div>[2026-02-18 21:04] SYSTEM READY. 2 entries missing from yesterday.</div>
+                <div class="divider">--------------------------------------------------</div>
+                <div><span class="terminal-prompt">&gt;</span><span class="terminal-input">45.00 groceries #weekly</span></div>
+                <div class="terminal-output">Added $45.00 to #weekly. (Time-Trade: 2.2h). Done.</div>
+                
+                <div><span class="terminal-prompt">&gt;</span><span class="terminal-input">12.00 school #fundraiser</span></div>
+                <div class="terminal-output">Added $12.00 to #fundraiser. (Time-Trade: 0.6h). Done.</div>
+                
+                <div><span class="terminal-prompt">&gt;</span><span class="terminal-input">summary</span></div>
+                <div class="divider">──────────────────────────────────────────────────</div>
+                <div class="highlight">WEEKLY STORY: THE GIVING ARCHITECT</div>
+                <div class="narrative">"Anita, this week you managed 14 receipts with surgical precision. While groceries remained your primary anchor, the fundraiser entry added a 'Giving' chapter to your story, trading 3 total hours of life-time for the community. You are currently 12% under budget."</div>
+                <div class="divider">──────────────────────────────────────────────────</div>
+                <div><span class="terminal-prompt">&gt;</span><span class="terminal-input">exit</span></div>
+                <div class="terminal-output">Data saved. 100% Integrity. Exiting...</div>
+            </div>
+        </div>
+
+        <!-- Direction 2: Pure Minimalist -->
+        <div class="direction-card">
+            <div class="direction-header">
+                <div class="direction-title">Direction: Pure Minimalist Ledger</div>
+            </div>
+            <p><strong>Philosophy:</strong> Maximum density. Only raw data and calculations. No emotional layer.</p>
+            
+            <div class="terminal-window">
+                <div>READY.</div>
+                <div><span class="terminal-prompt">&gt;</span><span class="terminal-input">45 groceries</span></div>
+                <div class="terminal-output">SAVED: 45.00 (GROCERIES)</div>
+                <div><span class="terminal-prompt">&gt;</span><span class="terminal-input">summary --week</span></div>
+                <div class="terminal-output">
+                    GROCERIES: $150.00 (7.5h)<br>
+                    UTILITIES: $200.00 (10.0h)<br>
+                    TOTAL: $350.00 (17.5h)
+                </div>
+            </div>
+        </div>
+
+        <!-- Direction 3: High Density Dashboard -->
+        <div class="direction-card">
+            <div class="direction-header">
+                <div class="direction-title">Direction: Text Dashboard</div>
+            </div>
+            <p><strong>Philosophy:</strong> Using ASCII characters to simulate a visual interface within the terminal.</p>
+            
+            <div class="terminal-window">
+                <div>+------------------------------------------+</div>
+                <div>| STATUS: ACTIVE | ENTRIES: 42 | GAP: 0    |</div>
+                <div>+------------------------------------------+</div>
+                <div><span class="terminal-prompt">&gt;</span><span class="terminal-input">add 12 coffee #misc</span></div>
+                <div class="terminal-output">
+                    [SUCCESS] ID: 1029<br>
+                    VALUE: $12.00 | TAG: #misc | TT: 0.6h
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
